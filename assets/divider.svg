@@ -8,5 +8,5 @@
     </linearGradient>
   </defs>
   <rect x="0" y="5.5" width="1000" height="1" fill="url(#d)"/>
-  <circle cx="500" cy="6" r="2.5" fill="#d6f5ff"/>
+  <rect x="497" y="3" width="6" height="6" fill="#d6f5ff"/>
 </svg>
