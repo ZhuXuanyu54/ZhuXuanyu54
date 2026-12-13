@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14405a"/>
+      <stop offset="0.5" stop-color="#0a2236"/>
+      <stop offset="1" stop-color="#040a14"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1000" height="110" fill="url(#w)"/>
+  <ellipse cx="500" cy="40" rx="360" ry="22" fill="#7affd6" opacity="0.12" filter="url(#g)"/>
+  <g stroke="#cfeeff" stroke-width="0.9" fill="none" stroke-linecap="round">
+    <path d="M120 34 Q 170 29 220 34 T 320 34" opacity="0.3"><animate attributeName="opacity" values="0.05;0.4;0.05" dur="6s" repeatCount="indefinite"/></path>
+    <path d="M430 52 Q 500 46 570 52 T 710 52" opacity="0.3"><animate attributeName="opacity" values="0.35;0.05;0.35" dur="7s" repeatCount="indefinite"/></path>
+    <path d="M740 30 Q 790 25 840 30 T 920 30" opacity="0.3"><animate attributeName="opacity" values="0.05;0.35;0.05" dur="5s" repeatCount="indefinite"/></path>
+    <path d="M220 76 Q 290 71 360 76 T 500 76" opacity="0.2"><animate attributeName="opacity" values="0.3;0.05;0.3" dur="8s" repeatCount="indefinite"/></path>
+    <path d="M600 88 Q 670 83 740 88 T 880 88" opacity="0.2"><animate attributeName="opacity" values="0.05;0.3;0.05" dur="6.5s" repeatCount="indefinite"/></path>
+  </g>
+  <text x="500" y="98" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" fill="#8fb4c9" letter-spacing="4">· STILL WATER ·</text>
+</svg>
