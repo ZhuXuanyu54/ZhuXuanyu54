@@ -1,99 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="100%" role="img" aria-label="Aurora, snow mountains and lake">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="100%" role="img" aria-label="Aurora over snow mountains and a still lake">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#03060f"/>
-      <stop offset="0.6" stop-color="#0a1830"/>
-      <stop offset="1" stop-color="#12304a"/>
+      <stop offset="0" stop-color="#02040c"/>
+      <stop offset="0.55" stop-color="#081529"/>
+      <stop offset="1" stop-color="#14405a"/>
     </linearGradient>
-    <linearGradient id="aur1" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="aurA" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2cffb0" stop-opacity="0"/>
-      <stop offset="0.3" stop-color="#2cffb0" stop-opacity="0.75"/>
-      <stop offset="0.65" stop-color="#4cc9f0" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2cffb0" stop-opacity="0.8"/>
+      <stop offset="0.6" stop-color="#4cc9f0" stop-opacity="0.75"/>
+      <stop offset="0.9" stop-color="#9b7bff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#9b7bff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="aur2" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="aurB" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7affd6" stop-opacity="0"/>
-      <stop offset="0.4" stop-color="#7affd6" stop-opacity="0.5"/>
-      <stop offset="0.8" stop-color="#a78bfa" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#7affd6" stop-opacity="0.45"/>
+      <stop offset="0.75" stop-color="#b79cff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#b79cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7affd6" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#7affd6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4cc9f0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#143a55"/>
-      <stop offset="1" stop-color="#050b16"/>
+      <stop offset="0" stop-color="#17465f"/>
+      <stop offset="0.5" stop-color="#0a2236"/>
+      <stop offset="1" stop-color="#040a14"/>
     </linearGradient>
-    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e8f1f8"/>
-      <stop offset="0.4" stop-color="#9fb4c7"/>
-      <stop offset="1" stop-color="#1c2a3d"/>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe9ff" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#bfe9ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#bfe9ff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="peak2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c3d3e0"/>
-      <stop offset="0.5" stop-color="#52687e"/>
-      <stop offset="1" stop-color="#0d1828"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081529" stop-opacity="0"/>
+      <stop offset="1" stop-color="#040a14" stop-opacity="0.95"/>
     </linearGradient>
-    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
-    <clipPath id="top"><rect width="1000" height="230"/></clipPath>
-    <clipPath id="bottom"><rect y="230" width="1000" height="110"/></clipPath>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b5d7c"/>
+      <stop offset="1" stop-color="#1b3550"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c4864"/>
+      <stop offset="1" stop-color="#11243a"/>
+    </linearGradient>
+    <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f8aa6"/>
+      <stop offset="1" stop-color="#1a2d44"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a4058"/>
+      <stop offset="1" stop-color="#0a1626"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7affd6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7affd6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="b14" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="b4" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    <filter id="b2"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="tglow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sk"><rect width="1000" height="232"/></clipPath>
+    <clipPath id="lk"><rect y="230" width="1000" height="110"/></clipPath>
+    <clipPath id="p1"><polygon points="320,92 140,232 500,232"/></clipPath>
+    <clipPath id="p2"><polygon points="742,104 590,232 900,232"/></clipPath>
+
+    <g id="range">
+      <!-- far range -->
+      <polygon points="0,232 70,178 130,206 210,150 290,205 380,168 470,210 560,160 650,208 740,170 830,205 920,165 1000,200 1000,232" fill="url(#far)" opacity="0.9"/>
+      <!-- mid range -->
+      <polygon points="0,232 0,196 80,158 150,200 230,170 300,215 440,225 540,172 610,206 700,195 780,215 860,168 940,198 1000,176 1000,232" fill="url(#mid)"/>
+      <!-- peak 1 -->
+      <polygon points="320,92 140,232 345,232" fill="url(#lit)"/>
+      <polygon points="320,92 345,232 500,232" fill="url(#shade)"/>
+      <g clip-path="url(#p1)">
+        <path d="M200 160 L246 142 L268 162 L295 138 L322 158 L346 136 L372 160 L400 140 L430 165 L500 150 L500 0 L200 0 Z" fill="#f2f9ff"/>
+        <path d="M320 92 L345 232 L500 232 L500 0 L320 0 Z" fill="#0a1830" opacity="0.32"/>
+      </g>
+      <!-- peak 2 -->
+      <polygon points="742,104 590,232 765,232" fill="url(#lit)"/>
+      <polygon points="742,104 765,232 900,232" fill="url(#shade)"/>
+      <g clip-path="url(#p2)">
+        <path d="M640 168 L680 150 L702 170 L726 146 L750 168 L776 148 L800 172 L830 156 L900 170 L900 0 L640 0 Z" fill="#f2f9ff"/>
+        <path d="M742 104 L765 232 L900 232 L900 0 L742 0 Z" fill="#0a1830" opacity="0.32"/>
+      </g>
+      <!-- foothills -->
+      <polygon points="0,232 0,214 120,196 220,222 330,206 460,226 560,200 680,224 800,204 920,222 1000,208 1000,232" fill="#0b1829"/>
+    </g>
   </defs>
 
   <rect width="1000" height="340" fill="url(#sky)"/>
 
   <!-- stars -->
   <g fill="#ffffff">
-    <circle cx="60" cy="40" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="140" cy="90" r="0.9"><animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="230" cy="30" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="330" cy="70" r="0.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/></circle>
-    <circle cx="420" cy="25" r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="4.5s" repeatCount="indefinite"/></circle>
-    <circle cx="520" cy="55" r="0.9"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="610" cy="20" r="1.3"><animate attributeName="opacity" values="1;0.4;1" dur="5.5s" repeatCount="indefinite"/></circle>
-    <circle cx="700" cy="85" r="0.8"><animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="790" cy="35" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="3.8s" repeatCount="indefinite"/></circle>
-    <circle cx="870" cy="75" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
-    <circle cx="940" cy="30" r="1.3"><animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/></circle>
-    <circle cx="90" cy="130" r="0.7"/><circle cx="380" cy="120" r="0.7"/><circle cx="660" cy="130" r="0.7"/><circle cx="900" cy="125" r="0.7"/>
+    <circle cx="48" cy="34" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="112" cy="82" r="0.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="176" cy="22" r="1"><animate attributeName="opacity" values="0.6;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="254" cy="58" r="1.5"><animate attributeName="opacity" values="1;0.3;1" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="338" cy="30" r="0.8"/>
+    <circle cx="402" cy="74" r="1"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="468" cy="18" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="552" cy="44" r="0.7"/>
+    <circle cx="618" cy="16" r="1.4"><animate attributeName="opacity" values="1;0.4;1" dur="5.4s" repeatCount="indefinite"/></circle>
+    <circle cx="690" cy="60" r="0.8"><animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="768" cy="26" r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="70" r="0.9"/>
+    <circle cx="905" cy="38" r="1.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="962" cy="86" r="0.8"/>
+    <circle cx="26" cy="110" r="0.7"/><circle cx="300" cy="105" r="0.7"/><circle cx="520" cy="95" r="0.6"/><circle cx="880" cy="118" r="0.7"/>
   </g>
 
-  <!-- aurora -->
-  <g clip-path="url(#top)">
-    <path fill="url(#aur1)" filter="url(#blur)" opacity="0.9">
-      <animate attributeName="d" dur="12s" repeatCount="indefinite"
-        values="M-50 120 C 150 30, 300 190, 500 100 S 850 40, 1050 120 L1050 190 C 850 120, 700 220, 500 170 S 150 100, -50 190 Z;
-                M-50 100 C 150 150, 300 40, 500 130 S 850 160, 1050 90 L1050 170 C 850 220, 700 110, 500 190 S 150 180, -50 170 Z;
-                M-50 120 C 150 30, 300 190, 500 100 S 850 40, 1050 120 L1050 190 C 850 120, 700 220, 500 170 S 150 100, -50 190 Z"/>
+  <!-- aurora glow + ribbons -->
+  <g clip-path="url(#sk)">
+    <ellipse cx="520" cy="130" rx="420" ry="70" fill="url(#glow)"/>
+    <path fill="url(#aurA)" filter="url(#b14)" opacity="0.85">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M-50 130 C 150 50, 300 170, 500 100 S 850 60, 1050 130 L1050 175 C 850 125, 700 190, 500 160 S 150 120, -50 175 Z;
+                M-50 110 C 150 150, 300 60, 500 130 S 850 150, 1050 100 L1050 160 C 850 190, 700 120, 500 175 S 150 170, -50 160 Z;
+                M-50 130 C 150 50, 300 170, 500 100 S 850 60, 1050 130 L1050 175 C 850 125, 700 190, 500 160 S 150 120, -50 175 Z"/>
     </path>
-    <path fill="url(#aur2)" filter="url(#blur)" opacity="0.8">
-      <animate attributeName="d" dur="16s" repeatCount="indefinite"
-        values="M-50 60 C 200 130, 400 20, 600 80 S 900 150, 1050 70 L1050 130 C 900 200, 750 90, 600 140 S 200 80, -50 130 Z;
-                M-50 80 C 200 40, 400 120, 600 50 S 900 60, 1050 110 L1050 160 C 900 120, 750 180, 600 110 S 200 150, -50 150 Z;
-                M-50 60 C 200 130, 400 20, 600 80 S 900 150, 1050 70 L1050 130 C 900 200, 750 90, 600 140 S 200 80, -50 130 Z"/>
+    <path fill="url(#aurB)" filter="url(#b14)" opacity="0.8">
+      <animate attributeName="d" dur="18s" repeatCount="indefinite"
+        values="M-50 70 C 200 130, 400 30, 600 80 S 900 130, 1050 70 L1050 115 C 900 170, 750 80, 600 120 S 200 90, -50 115 Z;
+                M-50 85 C 200 50, 400 120, 600 60 S 900 70, 1050 105 L1050 140 C 900 110, 750 160, 600 105 S 200 140, -50 135 Z;
+                M-50 70 C 200 130, 400 30, 600 80 S 900 130, 1050 70 L1050 115 C 900 170, 750 80, 600 120 S 200 90, -50 115 Z"/>
     </path>
-  </g>
-
-  <!-- far mountains -->
-  <path d="M0 230 L90 170 L150 205 L240 140 L330 210 L420 165 L520 215 L620 150 L720 205 L810 160 L900 200 L1000 165 L1000 230 Z" fill="url(#peak2)" opacity="0.85"/>
-  <!-- near mountains with snow -->
-  <path d="M0 230 L120 150 L200 195 L320 90 L430 200 L520 160 L610 205 L740 100 L860 195 L940 150 L1000 190 L1000 230 Z" fill="url(#peak)"/>
-  <path d="M320 90 L290 128 L312 122 L328 140 L345 120 L368 130 Z M740 100 L708 140 L732 132 L750 150 L768 130 L792 142 Z" fill="#ffffff" opacity="0.95"/>
-
-  <!-- lake -->
-  <rect y="230" width="1000" height="110" fill="url(#lake)"/>
-  <g clip-path="url(#bottom)" opacity="0.55">
-    <g transform="translate(0 460) scale(1 -1)">
-      <path d="M0 230 L120 150 L200 195 L320 90 L430 200 L520 160 L610 205 L740 100 L860 195 L940 150 L1000 190 L1000 230 Z" fill="url(#peak)" filter="url(#soft)"/>
-      <path d="M-50 120 C 150 30, 300 190, 500 100 S 850 40, 1050 120 L1050 190 C 850 120, 700 220, 500 170 S 150 100, -50 190 Z" fill="url(#aur1)" opacity="0.4" filter="url(#blur)" transform="translate(0 -30)"/>
+    <!-- curtain rays -->
+    <g filter="url(#b4)" fill="url(#ray)">
+      <rect x="250" y="70" width="7" height="125"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="300" y="60" width="5" height="135"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="7s" repeatCount="indefinite"/></rect>
+      <rect x="360" y="75" width="8" height="120"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="5s" repeatCount="indefinite"/></rect>
+      <rect x="425" y="55" width="6" height="140"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="8s" repeatCount="indefinite"/></rect>
+      <rect x="485" y="65" width="9" height="130"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="6.5s" repeatCount="indefinite"/></rect>
+      <rect x="550" y="50" width="6" height="140"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="7.5s" repeatCount="indefinite"/></rect>
+      <rect x="615" y="62" width="8" height="130"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="5.5s" repeatCount="indefinite"/></rect>
+      <rect x="690" y="72" width="6" height="120"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="9s" repeatCount="indefinite"/></rect>
+      <rect x="760" y="85" width="7" height="105"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="6s" repeatCount="indefinite"/></rect>
     </g>
   </g>
-  <!-- water ripples -->
-  <g stroke="#bfe9ff" stroke-width="0.8" fill="none" opacity="0.35">
-    <path d="M100 255 Q 140 251 180 255 T 260 255"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="5s" repeatCount="indefinite"/></path>
-    <path d="M420 275 Q 470 270 520 275 T 620 275"><animate attributeName="opacity" values="0.5;0.1;0.5" dur="6s" repeatCount="indefinite"/></path>
-    <path d="M720 258 Q 760 254 800 258 T 880 258"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="4.5s" repeatCount="indefinite"/></path>
-    <path d="M250 300 Q 300 296 350 300 T 450 300"><animate attributeName="opacity" values="0.4;0.1;0.4" dur="5.5s" repeatCount="indefinite"/></path>
+
+  <!-- mountains -->
+  <use href="#range"/>
+
+  <!-- mist at base of mountains -->
+  <rect y="196" width="1000" height="40" fill="url(#mist)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="10s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- lake -->
+  <rect y="232" width="1000" height="108" fill="url(#lake)"/>
+  <g clip-path="url(#lk)">
+    <g transform="translate(0 464) scale(1 -1)" opacity="0.5" filter="url(#b2)">
+      <use href="#range"/>
+    </g>
+    <ellipse cx="520" cy="262" rx="380" ry="26" fill="#7affd6" opacity="0.10" filter="url(#b14)"/>
+    <rect y="232" width="1000" height="108" fill="url(#fade)"/>
   </g>
-  <rect y="230" width="1000" height="1" fill="#cfeaff" opacity="0.4"/>
+  <!-- ripples -->
+  <g stroke="#cfeeff" stroke-width="0.8" fill="none" stroke-linecap="round">
+    <path d="M90 250 Q 130 246 170 250 T 250 250" opacity="0.25"><animate attributeName="opacity" values="0.05;0.4;0.05" dur="5s" repeatCount="indefinite"/></path>
+    <path d="M740 246 Q 780 242 820 246 T 900 246" opacity="0.25"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="6s" repeatCount="indefinite"/></path>
+    <path d="M170 312 Q 230 307 290 312 T 410 312" opacity="0.2"><animate attributeName="opacity" values="0.3;0.05;0.3" dur="5.5s" repeatCount="indefinite"/></path>
+    <path d="M620 318 Q 690 313 760 318 T 900 318" opacity="0.2"><animate attributeName="opacity" values="0.05;0.35;0.05" dur="7s" repeatCount="indefinite"/></path>
+  </g>
+  <rect y="231.5" width="1000" height="1.2" fill="#d8f1ff" opacity="0.35"/>
 
   <!-- title -->
-  <text x="500" y="285" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="34" font-weight="600" fill="#eaf6ff" letter-spacing="3">Xuanyu Zhu</text>
+  <text x="500" y="292" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="30" font-weight="600" fill="#f2fbff" letter-spacing="6" filter="url(#tglow)">XUANYU ZHU</text>
 </svg>
