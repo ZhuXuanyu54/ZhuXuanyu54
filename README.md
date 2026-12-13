@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/ZhuXuanyu54">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=%24+whoami;Xuanyu+Zhu;Cognitive+Science+%C3%97+Deep+Learning+%C3%97+Graphics" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=%24+whoami;Xuanyu+Zhu" alt="typing" />
 </a>
 
 ![Visitors](https://komarev.com/ghpvc/?username=ZhuXuanyu54&color=30363d&labelColor=0d1117&style=flat-square&label=visitors)
@@ -15,7 +15,6 @@
 name      : Xuanyu Zhu
 school    : Shandong University
 location  : China
-focus     : cognitive science · deep learning · computer graphics
 learning  : Rust · Docker · Django · PyTorch
 ```
 
