@@ -12,17 +12,6 @@
 
 </div>
 
-## 🪪 Player Card · 玩家名片
-
-| | |
-|---|---|
-| 🎓 **School 学校** | Shandong University 山东大学 |
-| 🧪 **Major vibes 方向** | Cognitive Science × Deep Learning × Computer Graphics |
-| 🎤 **Favorite artist 本命** | Taylor Swift 🩷 |
-| 🏆 **Current quest 当前任务** | Learning Rust · Docker · Django · PyTorch |
-| ⚡ **Superpower 超能力** | Turning caffeine + lyrics into code |
-| 🕐 **Active hours 活跃时间** | Late night, of course 🌙 |
-
 ## 💿 My Coding Eras · 我的代码纪元
 
 <div align="center">
